@@ -1,0 +1,41 @@
+# ============================================================
+# Aegis AI — Phase I: Chest X-Ray Classification
+# requirements.txt
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# GPU acceleration (optional but recommended for training):
+#   pip install tensorflow[and-cuda]>=2.12.0  (Linux/WSL2)
+#   pip install tensorflow-metal              (macOS M1/M2/M3)
+# ============================================================
+
+# ── Core Deep Learning ────────────────────────────────────────
+tensorflow>=2.12.0
+
+# ── Numerical Computing ───────────────────────────────────────
+numpy>=1.23.0
+
+# ── Data Handling & Logging ───────────────────────────────────
+pandas>=1.5.0
+
+# ── Visualisation ─────────────────────────────────────────────
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# ── Machine Learning Utilities ────────────────────────────────
+scikit-learn>=1.1.0
+
+# ── Image I/O ─────────────────────────────────────────────────
+Pillow>=9.0.0
+opencv-python>=4.7.0
+
+# ── Progress Bars ─────────────────────────────────────────────
+tqdm>=4.64.0
+
+# ── Optional: TensorFlow Addons (Focal Loss, etc.) ────────────
+# tensorflow-addons>=0.19.0   # uncomment for Focal Loss support
+
+# ── Optional: Mixed Precision Training ────────────────────────
+# tensorflow>=2.12.0 includes mixed precision natively via:
+# tf.keras.mixed_precision.set_global_policy('mixed_float16')
